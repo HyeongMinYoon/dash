@@ -103,12 +103,13 @@ h2::before{content:"";display:inline-block;width:3px;height:10px;background:var(
 <div id="warnbox"></div>
 <section class="card"><h2>요약</h2><div class="grid4" id="sum"></div></section>
 <section class="card"><div id="ibbox"></div></section>
+<section class="card" id="aicard" hidden><h2>AI 모의투자 · 가상 $10,000</h2><div class="grid4" id="aibox"></div></section>
 </div>
 <script>
 addEventListener('error', () => { const w = document.getElementById('warnbox');
   if (w && !w.innerHTML) w.innerHTML = '<div class="card warn">화면 오류: 데이터를 표시하지 못했습니다</div>'; });
 </script>
-<script id="encdata" type="application/json">{"v": 1, "kdf": "PBKDF2-SHA256", "iter": 300000, "salt": "MgjLZ9eSVrPFwj+MQQ/zFQ==", "iv": "tUfctbb7uAKvjz0u", "ct": "tXzeU7W+E1QIxSuyaLT8Aub0WCT+q4kbhHuusp0T/azL9e6JaX+7ucVH42AXJGJynXXnu7ydV7d+0cCkgGxzJKhgMXeLpCxkXXHi+NWt8ervifxeoUnP45aJ66lTxQl13/49h7kHVg6z/MqgwKM6rPeLNe33kPQwxFMcWhZPdYRTz1pbOyDyGl/hU2EGKT3by3lYhwM3jd7InYcU5Q1af57IEmQ47sKk0T2bP11UDoi2JLv93rIRxbLniNSbL2noM1VaqfqAUwTKso2hnGssLG3iK1IMcmywBuHWa0tkwGZwTIl6oIkYxWLtwC2SLxd8NQREyrNl3l2SwbkcwmlqKEtl2LdaNa8qflCCYbbabzi1BtuOSPBWk1RGOG9vBPliNYxjdB0IFvcdHTtByeiuH+go5py699VkKT83t4CZ4l9em0IVzt9M5W+2pfOCUHDpuMllmX+uh8GZpbUL0Ui1iCGCedh/0zeJ4kTokQ8BjOT6ZijWMaGnFor29sGt4870icDuogYBYsoiulqZINSi1FuL6dmLUXzMT6TD3uLKBGmipUuo8j6JqLofubskTVQ7QbPCobEUJmZQTOeLQq/bjcliJ5PyreDtK3tv1nTQRdU3KdSp2qPYCwW65OnU6jMhaTELbgoR9mRJKJdW2CjxswmoQNOTGTPfm6UdmsviiZwykn8KvezzEwl0VbaGk3Wo4dClYqwAC1j0kMsDZsYfxBeaEOs2FAMJZjNmkyiZWGk4eudVNkFl06N6BfL22c16q8qJKs5kv/TW0gTBR4bL9KNoG0013AT7Av0GjDIi+HkLAXbw9UTwPQ3J9zesKpcyMKly0z3fPN8MtH/Z7BZUbihqLv/rwBN7OAOCu4RWHefagnMRRw41VeewjxybeluxdAujscOKKRNMcKfIzpplGdE3i3U2Dqh8EiQok1+Dm7lsDfOXd/lPPebnR0Rblq2en4NQ1NcZuCep4+SiYsZts1ILqCK62HLDPIoEdSEW4R5QVsYQ6u2rPrmEcwmjiLBSE9ghiw5cZj65nlQgN7QNDqZMdI/1ejLxy6UX3JIGMsPQ9c0vAFgzxeK78okHhWMYGTueMU7lPbR9GuVfRy1eiwhmA0lJ9hf5uTr6/5AZ0Z0Lde6mcDwuQoX1MIU3OGG83mw5lZsWcQEGJgssoEx/UW6LcWIUyJecmap3elUw+aBG3/CpnpOaOUMoaKDicG8e9QS7xs2plrw12K8RtzfpUGK/QA08GEHAyMRfz19BnJlvrPw8iVyC3uFVAsxSp6NkBvVbCusnyncb11SZBhhd0P0DsdG0BqpBssRE9qQapvZDNePF7/3JlDigbxg/+14QRpIQad7INIWqGNAdB4Y/rlX/fUuJlL9RgKw/rNGT6FRk0+RhbcOhyH9Ok1I1fC9veCxOe/IxirvDhmMkiV8lwKaC8g02PSAl5Ymu4JZlxrwPHGHyu/XWgEYQrpKsne7VF60niQEwDE6q/1mUZEF0eDc++I+wchBqn7825bunIH0AO2D3EQLeMx1VCTq1UGPRz+uUP3kw9eVbYIGGrOTTH8KZJJURLOT8/vKHng7vkJS7v1/BVsoxpKNpAK9d+Mlr41iYjwKSjU1qaC6vxnkTs4ledJh0ag+tnr3e0kImW5xk+9ItZX8k5lCl4fmpHFP5hBim17QdBM8xSyFHVMxQAWJMUigoKGJB28jFim/6X3BbWOJLUpRT/yD+45dOMPAST6aG/f+NxQozbvzhoxWJzmso2PxTZoHH+sYdQpBAfichtLGIxt/zzUrfstOPPjmP9EXqurkFOjssrS33dvwPA6EYwSpQH9yO3l3QGJCY"}</script>
+<script id="encdata" type="application/json">{"v": 1, "kdf": "PBKDF2-SHA256", "iter": 300000, "salt": "3bqXfbSFJ3qtDyKw/6LLiA==", "iv": "lI3V55L1HDQ0+PZd", "ct": "jtWbhGVLVNwgZbb4RNC2Xd/hN1IdJPtA3LolAol36zgz0sA9HO4dq+WslKM6AuF89FAygPj9WAEo6R/Wx0ifPdKuksLIfJxIgU22gg/YX0Vv69uvJ0haqS/fhWvKfeffgJLKZmGVBS88hKAI7++pWkDHs3MOnN1xdYEbNT4XUEmIizAn/GZco05vs1+3enxINt7IoW3hy7Ts4TWTwYnuHa5fA02TK6lZwFv4WFPktpVanEKUwfhA+LQHS08Z75fjMCjmpqp7MGIZXFRQxEBSEaQPU1l45l98NCnsVuhdnADZ9PdZtZXx/ZBcDCEQJ7c+4uoGe79IgU3H2/dxnsuj2tQPU5rWGMt7Ax3FcEhP2WHCun1kZLiP+1NIqrpXtZ2OluOI2RJRJooicJ7wYrYj76MJEUfPM2SyDAdGxijsGvpgR45Q2lusfkA21wiX4DpjisYT6NA/tVeDs5StAvzUznAZznF23CCSC6K9dKpj4aEuLcuKiRJZ+soqas7qFxqjfofM6by+MKpYGSxI7r8C4EbEGkA3a7JOjkJJUbTDfAExMziUW/ZGGAHpbGaN0SRUZfs1sLrJeLsmRRd9TWNlR6H3Ri4V4YvavQZ2RT01UAa1XVRS8poE/Oot0u4r/qODkooK5WPu6OzIEZru4NY/gHwu2MnbEpzlgE3V97spR36I9zluUw1sx3mcNEyTfVPKEqSTBbGq4zbzOVgyfNeO9+Qb2n1UassZwAwqcNsVvQMGhtqeJdoMP7MpCSn3C/EDTH0TnQNUQ8KQlrqpK05Ooi3VODsjEnZVhz4iEmSBQ0bp1K2naQA8S1n/nbqIxB5iqksvy4lDp7A61M/b/TtxtOA6xatvsAuwZL15RRqERwo+B2YWBn74zxaBZPb7mCnWvlCWMA+bw8ab5alOLIQeSo+QxwTUTVKlQIJpGKtTiRMd8g9SR7CmzSg6vGYjHYAa26dARx+tK1XgIIBHge4wh9nJoP+iHnptxSiOfqcezLO413vtWgmks9CRfCOsz7E+mospqL8mpowZcLSNVI4uDzCjimWDXcFPl521ENhy4G58nP4LZIzya7233+xakfyxV/TzEKDoz+rTHtaXC5GTwdits/FUWLY77lNwAg2nOtaI+aJtAG+dUCotjqZawQmQRYK+GKRq2P1TSvso4wSpOkZ79Go9TpRk8+mn4E95iwBKrOJRCvRIwropjoRWGoXsETuWe0vHZsbEhO5QfWFst82osTH/TAB/xW7Kd75HCc2e6KzEK9FkaHC/ylX3pgjcjtU3dVlZ+ZwulKu8URpUvrmWVEQ7l1Rz7Vd1HP90REdUSx0CfWZAa9S5ccBxho/u5CjVHEYjrZT9RYWv0+cw/9xTopBgcE6po6EsXfI8mkvgV/ZinqAtwtzcXApXANYN89nicvvKIaaqUh4G5RBgqZOFo4HRgYId5TLzFuGqT/29WiCCFucM0jtQBZkokG1bz87FQpbWe/Xnt9p0BcMjOreHzXoJuvA1NSjbGla92p+MzZDiPL6q5zzUQKj2rJKhIvENl+b7SLFUtjAxP4M9xf+CUxPvcvAhbIhcTKeDEOBwFsUCv/llQM3y+Cwt1CIRYvmZVhDoDQm18mBv8znkUndmuCh3MgKFHpLLQ9fRCY4rmlRKBcKk/2BjSXtn5eHurUL2SPDDpN1oOYuM3uRXG4OIIAXA7MLxgo0y2p1XQevJ600V5wQAXOcSv8wDfpZSu1HH+mI72/rjvB6UIZcfPYgmmK+DO2ZJ2gQsEDqdrKfy9h77dt2hDWrQ6/9s/KCCPAwPCPMUKtSLvBJmA6y3IoEiM8J1rM9NWGG08jHN9heuOk9Qw/cz3cs3GvAw2jjSLzAzWsKSG8FA0i9lYjf4Q4Gxt540Piu14uHDlufYrQ+vBULZawg1LnhiKwxKI8atzvXldrWDT7yTKbQNYy9Ox8m103uXXGVNctqJ12qe14PPLA=="}</script>
 <script>
 window.__render = function(__t){
 const D = JSON.parse(__t);
@@ -148,6 +149,16 @@ $('ibbox').innerHTML = IB.map(d => {
     + '<div class="cells">' + half(0, m, T) + half(m, N, T) + '</div>'
     + '<div class="t2">' + dots + '<em>목표 +' + (d.target_eff != null ? d.target_eff : d.target_pct) + '%' + (d.qty > 0 && d.target_eff_px ? ' ($' + d.target_eff_px.toFixed(2) + ')' : '') + ' · 사이클 ' + d.cycle + '회 · 실현 ' + fD(d.banked) + '</em></div></div>';
 }).join('');
+
+if (D.ai) {
+  const pc = v => v == null ? '<span class="mut">시작 전</span>'
+    : '<span class="' + (v > 0 ? 'up' : v < 0 ? 'dn' : '') + '">' + (v > 0 ? '+' : '') + v.toFixed(2) + '%</span>';
+  $('aibox').innerHTML = [
+    ['평가액', fD(D.ai.equity)], ['수익률', pc(D.ai.started ? D.ai.ret : null)], ['S&amp;P500', pc(D.ai.spy)]
+  ].map(x => '<div class="stat"><div class="l">'+x[0]+'</div><div class="v">'+x[1]+'</div></div>').join('')
+    + (D.ai.missed ? '<div class="l mut" style="grid-column:1/-1;font-size:11px">오늘 AI 판단이 제출되지 않아 보유만 유지합니다</div>' : '');
+  $('aicard').hidden = false;
+}
 };
 
 // ── 잠금 해제: PBKDF2 로 키를 만들고 AES-GCM 복호화. 성공해야 렌더링이 시작된다.
